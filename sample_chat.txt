@@ -1,0 +1,105 @@
+ws://localhost:8000/channel?user_id=user-1&thread_id=th-1
+ws://localhost:8000/logs?user_id=user-1&thread_id=th-1
+
+
+{
+    "message": "List all tenants",
+    "type": "query",
+    "cluster": "cluster-1"
+}
+
+{
+    "message": "List all namespaces in tenant cc",
+    "type": "query",
+    "cluster": "cluster-1"
+}
+
+{
+    "message": "Does namespace mcp exists in tenant cc?",
+    "type": "query",
+    "cluster": "cluster-1"
+}
+
+{
+    "message": "Get all the topics in cc/login-activity",
+    "type": "query",
+    "cluster": "cluster-1"
+}
+
+{
+    "message": "Can you give me backlog info of topic persistent://cc/login-activity/login-activity-events",
+    "type": "query",
+    "cluster": "cluster-1"
+}
+
+{
+    "message": "Create a namespace mcp in cc",
+    "type": "query",
+    "cluster": "cluster-1"
+}
+
+{
+    "message": "Does topic sn-mcp exists in this namespace? If not create the topic",
+    "type": "query",
+    "cluster": "cluster-1"
+}
+
+{
+    "message": "Does topic sn-mcp exists in this namespace?",
+    "type": "query",
+    "cluster": "cluster-1"
+}
+
+{
+    "message": "Can you create a topic sn-mcp with 2 partitions in the namespace",
+    "type": "query",
+    "cluster": "cluster-1"
+}
+
+{
+    "message": "Now get all the topics in that namespace",
+    "type": "query",
+    "cluster": "cluster-1"
+}
+
+
+{
+    "message": "Change the topic to 3 partitions",
+    "type": "query",
+    "cluster": "cluster-1"
+}
+
+
+{
+    "message": "Now delete the topic",
+    "type": "query",
+    "cluster": "cluster-1"
+}
+
+
+
+
+{
+    "message": "Create a non partitioned topic called sn-mcp in same namespace",
+    "type": "query",
+    "cluster": "cluster-1"
+}
+
+
+{
+    "message": "Does the topic sn-mcp exists in namespace cc/mcp? If not create it with 2 partitions",
+    "type": "query",
+    "cluster": "cluster-1"
+}
+
+{
+    "message": "What are the subscriptions of all the topics in cc/automationrule",
+    "type": "query",
+    "cluster": "cluster-1"
+}
+
+
+{
+    "type": "approval", 
+    "approve": true,
+}
