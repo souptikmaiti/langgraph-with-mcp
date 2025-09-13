@@ -1,5 +1,5 @@
 [project]
-name = "streamops-with-sn-mcp-server"
+name = "langgraph-with-mcp"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"

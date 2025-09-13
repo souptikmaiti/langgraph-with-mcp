@@ -27,7 +27,7 @@ async def lifespan(app: FastAPI):
     # Shutdown: Clean up all MCP clients
     await cleanup_mcp_client()
 
-app = FastAPI(title="StreamOps Agent API", version="1.0.0", lifespan=lifespan)
+app = FastAPI(title="Langgrapgh MCP Agent API", version="1.0.0", lifespan=lifespan)
 
 class QueryRequest(BaseModel):
     message: str

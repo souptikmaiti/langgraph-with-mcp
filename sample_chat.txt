@@ -9,31 +9,31 @@ ws://localhost:8000/logs?user_id=user-1&thread_id=th-1
 }
 
 {
-    "message": "List all namespaces in tenant cc",
+    "message": "List all namespaces in tenant abc",
     "type": "query",
     "cluster": "cluster-1"
 }
 
 {
-    "message": "Does namespace mcp exists in tenant cc?",
+    "message": "Does namespace mcp exists in tenant abc?",
     "type": "query",
     "cluster": "cluster-1"
 }
 
 {
-    "message": "Get all the topics in cc/login-activity",
+    "message": "Get all the topics in abc/pqr",
     "type": "query",
     "cluster": "cluster-1"
 }
 
 {
-    "message": "Can you give me backlog info of topic persistent://cc/login-activity/login-activity-events",
+    "message": "Can you give me backlog info of topic persistent://abc/pqr/xyz",
     "type": "query",
     "cluster": "cluster-1"
 }
 
 {
-    "message": "Create a namespace mcp in cc",
+    "message": "Create a namespace mcp in abc",
     "type": "query",
     "cluster": "cluster-1"
 }
@@ -87,13 +87,13 @@ ws://localhost:8000/logs?user_id=user-1&thread_id=th-1
 
 
 {
-    "message": "Does the topic sn-mcp exists in namespace cc/mcp? If not create it with 2 partitions",
+    "message": "Does the topic sn-mcp exists in namespace abc/mcp? If not create it with 2 partitions",
     "type": "query",
     "cluster": "cluster-1"
 }
 
 {
-    "message": "What are the subscriptions of all the topics in cc/automationrule",
+    "message": "What are the subscriptions of all the topics in abc/automationrule",
     "type": "query",
     "cluster": "cluster-1"
 }
